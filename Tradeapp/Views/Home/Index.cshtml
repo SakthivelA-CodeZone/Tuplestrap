@@ -1,0 +1,145 @@
+﻿@{
+    TempData.Keep();
+}
+
+    
+
+@* @model IEnumerable<Tradeapp.Model.Class1> *@
+@model Tradeapp.Model.Class1
+
+      @*   @{
+             List<Tradeapp.Model.Class1> products = new List<Tradeapp.Model.Class1>();
+
+             products = ViewBag.ContentList;
+
+
+         } *@
+
+
+ @* @foreach (Tradeapp.Model.Class1 item in Model)   *@
+            {
+        <div class="container my-5">
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card product-card ">
+                        <img src="https://www.apple.com/assets-www/en_WW/mac/01_product_tile/large/mba_13_15_79c9165d6_2x.jpg" class="card-img-top">
+                        <div class="card-body text-center">
+                            <h1>MacBook Air 13” and 15”</h1>
+                            <h1>@TempData["Name"]</h1>
+                            <h5>@TempData["Description"]</h5>
+
+
+                       
+                            <p>From ₹99900.00</p>
+                            <a href="#" class="btn btn-primary">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card product-card ">
+                        <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-40-17air-202509?wid=680&hei=528&fmt=p-jpg&qlt=95&.v=WVVFRzUzVk1oblJhbW9PbGNSU25jci9mUU0zMkc5ekxlZHFEM05NWkp3NUMxQXc4S3pBZE5lUDJlTzVYSUYydFMwV0hhcmdVdXZzZ1NwTlFUaEgwTCtUZHJHS0dDSWYyeUtQd0tjOERiaFE" class="card-img-top">
+                        <div class="card-body text-center">
+                            <h1>@Model.Name</h1>
+                            <h1>@Model.Price</h1>
+
+                        @*     <h1> Seller Id: @item.seller.Sellerid</h1>
+                        <h1> Seller Address:@item.seller.SellerAddress</h1> *@
+                            <p>From ₹119900.00</p>
+                            <a href="#" class="btn btn-primary">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="card product-card ">
+                        <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MX2D3?wid=532&hei=582&fmt=png-alpha&.v=YVo4RFdhVU5yOEtndnBqTVBDZytYQUhqc0NvK2RZTVd5TWVhUDFuQlo0MlVSVEd3WGxyWkRkbCttOFdLT3Y0VUdXQ1pIVUZFeHUrOEx0QnlPY1lrdWc" class="card-img-top">
+
+                        <div class="card-body text-center">
+                            <h1>Apple Pencil Pro</h1>
+                            <p>MRP ₹11900.00</p>
+                            <a href="#" class="btn btn-primary">Buy Now</a>
+                        </div>
+                    </div>
+                </div>
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src=" https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-50-whyswitch-202409_GEO_IN?wid=960&hei=1000&fmt=p-jpg&qlt=95&.v=a0VZRGwzbFU2ZnBxaDF6UFlUaExVSGtSbVBvSnlldlBwbnVZbXBiMDdGNGw0SlpyZGY2R3lHL05yeVBDWGw1WXN2Mmx4a3VvSnUzaFUvSVlVRUJkbEw4eEV0QUt4a2RjTmx2NExSTXNTdyt5elp5ZHFvZWZkMk1kSW9CRzRIT24" class="card-img-top" />
+                                <div class="card-body text-center">
+                                    <h1>Product 4</h1>
+                                    <p>500</p>
+                                    <a href="#" class="btn btn-primary">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-50-airpods-engraving-202509?wid=960&hei=1000&fmt=p-jpg&qlt=95&.v=bW5DbTUrY1FQY3hLZkh5RWNmZW14MDVyMkkyd2NJSkdmVzg4NHNHdzQvTlBQT0VSVFdid3hIdDNVY3dWY2VkRXU2S1NDY0Mybzd2UUxDKzhkSmN0dE5LQzdVZ2V3VnpqcXFKTGxlK1dFUXpvaGRQZE9SZXhHVTgyb0RZaE1TTUQ" class="card-img-top" />
+
+                                <div class="card-body text-center">
+                                    @* <h1>@item.seller.SellerAddress</h1>
+                                    <p>@item.seller.Sellerid</p> *@
+                                    <a href="#" class="btn btn-primary">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src=" https://www.apple.com/v/watch/bt/images/overview/select/product_s11__c23ym6fc09me_large_2x.png" class="card-img-top" />
+
+                                <div class="card-body text-center">
+                                    <h1>Apple Watch Series 11</h1>
+                                    <p>From ₹46900.00</p>
+
+                                    <a href="#" class="btn btn-primary">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MFFH4_FV401?wid=532&hei=582&fmt=png-alpha&.v=OGN2djFBRUQyczRmK0ZFaEg3QXBnU1AyQkRuTmdJem9TZ0dDa0s1WkZVbGc1WnVrTk9XRnAweVJaZ3RqTnArVjVQT28rZzZZLyt6dzhRMWQxNkhlTEE" class="card-img-top" />
+
+                                <div class="card-body text-center">
+                                    <h1>Product 7</h1>
+                                    <p>500</p>
+                                    <a href="#" class="btn btn-primary">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MT0H3?wid=532&hei=582&fmt=png-alpha&.v=TUVRWEh0REk1ZzREdi9pbHArdXllQUhqc0NvK2RZTVd5TWVhUDFuQlo0M1ZtSWRST09xWUhKK2dQaEhhZTB1OXdNVzdWSEpaaXo4UllWbk0wYTNTclE" class="card-img-top" />
+
+                                <div class="card-body text-center">
+                                    <h1>Product 8</h1>
+                                    <p>500</p>
+                                    <a href="#" class="btn btn-primary">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-4">
+                            <div class="card product-card ">
+                                <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airpods-pro-3-hero-select-202509?wid=532&hei=582&fmt=png-alpha&.v=cmp4MmZ6OWxOeHNNTXh4SzlBNUpEb1RucE9zZTI5eEREaWZpY29lSld3eG5ybFVoUG5ONDlkK2JkbHErdVFSNVM0TjRWdzF2UjRGVEY0c3dBQVZ6VFk1ZmVZeDNxQ3ljaDhwR2JKTTZHaDg" class="card-img-top" />
+
+                                <div class="card-body text-center">
+                                    <h1>Product 9</h1>
+                        <p>AirPods Pro 3</p>
+                                    <a href="#" class="btn btn-primary">Buy Now</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+ 
+
+        
+}

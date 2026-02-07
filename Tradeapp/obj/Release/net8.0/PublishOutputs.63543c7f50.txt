@@ -1,0 +1,7 @@
+C:\Users\HP\Desktop\C#&.NET\Tradeapp\obj\Release\net8.0\PubTmp\Out\Tradeapp.exe
+C:\Users\HP\Desktop\C#&.NET\Tradeapp\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+C:\Users\HP\Desktop\C#&.NET\Tradeapp\obj\Release\net8.0\PubTmp\Out\appsettings.json
+C:\Users\HP\Desktop\C#&.NET\Tradeapp\obj\Release\net8.0\PubTmp\Out\Tradeapp.dll
+C:\Users\HP\Desktop\C#&.NET\Tradeapp\obj\Release\net8.0\PubTmp\Out\Tradeapp.deps.json
+C:\Users\HP\Desktop\C#&.NET\Tradeapp\obj\Release\net8.0\PubTmp\Out\Tradeapp.runtimeconfig.json
+C:\Users\HP\Desktop\C#&.NET\Tradeapp\obj\Release\net8.0\PubTmp\Out\Tradeapp.pdb
